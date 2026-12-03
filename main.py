@@ -39,10 +39,12 @@ set_site_information(
     author="Danielle Hannold",
     description="Practice your basic math skills!",
     sources="Thanks to the Drafter docs and my study group.",
-    planning=["project_design.pdf", "project_pick.pdf", "chatgpt.pdf"],
+    planning=["project_design.pdf", "project_pick.pdf", "chatgpt.pdf", "project_feedback.pdf", "project_update.pdf"],
     links=["https://github.com/dhannold/math-quiz/blob/main/project_design.pdf",
            "https://github.com/dhannold/math-quiz/blob/main/project_pick.pdf",
-           "https://github.com/dhannold/math-quiz/blob/main/chatgpt.pdf"]
+           "https://github.com/dhannold/math-quiz/blob/main/chatgpt.pdf",
+           "https://github.com/dhannold/math-quiz/blob/main/project_feedback.pdf",
+           "https://github.com/dhannold/math-quiz/blob/main/project_update.pdf"]
 )
 hide_debug_information()
 set_website_framed(False)
